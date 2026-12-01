@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberfall — Survive the Long Night</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='26' font-size='26'%3E%F0%9F%94%A5%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main class="stage">
+  <canvas id="game" width="960" height="540" aria-label="Emberfall: a survivor gathers wood, stone and berries by day, builds a campfire, and keeps the wolves at bay through the night. WASD to move, E to gather, B to build a campfire, Q to eat, Space to swing the axe."></canvas>
+  <p class="hint">WASD / arrows move &nbsp;·&nbsp; E gather / feed fire &nbsp;·&nbsp; B build campfire &nbsp;·&nbsp; Q eat &nbsp;·&nbsp; SPACE swing axe &nbsp;·&nbsp; P pause &nbsp;·&nbsp; M mute</p>
+</main>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
